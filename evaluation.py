@@ -16,3 +16,10 @@ def evaluate_gloss_list(pred_gloss, gold_gloss):
     }
 
     return score_dict
+
+def evaluate_gloss_df(pred_df, gold_df):
+    '''Evaluate a dataframe of glossed sentences (column name: glosses).'''
+    pred_gloss_list = pred_df['glosses'].tolist()
+    gold_gloss_list = gold_df['glosses'].tolist()
+
+    return evaluate_gloss_list(pred_gloss_list, gold_gloss_list)

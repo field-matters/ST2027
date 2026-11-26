@@ -134,7 +134,7 @@ We will mainly evaluate the quality of the predicted gloss. However, we encourag
 
 We will use the following metrics to evaluate the predicted gloss quality: *Morpheme Error Rate* (MER), *Word-level Accuracy*, and *Morpheme-level Accuracy*.  
 The main metric for the ranking is **MER**, following [Ginn et al., (2026)](https://aclanthology.org/2026.acl-long.1657/), while both accuracy scores follow the previous literature for information purposes.  
-The evaluation relies on the [`glossing` package](https://github.com/michaelpginn/glossing/tree/main) and can be run using the [`evaluation.py`](evaluation.py) file
+The evaluation relies on the [`glossing` package](https://github.com/michaelpginn/glossing/tree/main) and can be run using the [`evaluation.py`](evaluation.py) file.
 
 We will average each language's evaluation metric scores per language set.
 

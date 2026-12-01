@@ -89,14 +89,14 @@ The corresponding citations for the languages are detailed in a section below.
 Submissions to the shared task should follow the rules below:
 - Model: Any type of model is allowed, provided that the system is based on *open-source* or *open-weight* models (if LLM-based).   
 We encourage you to upload your system to GitHub or HuggingFace.  
-Closed-source models can be used for other purposes (e.g., summarising a grammar book, generating pseudo-training data)
+Closed-source models can be used for other purposes (e.g., summarising a grammar book, generating pseudo-training data).
 - Dataset: Regarding the glossing dataset, we consider the GlossLM/PolyGloss dataset as the main *labelled* dataset to use.  
 More details on the allowed datasets are below.
 - Participation tracks: We consider two sets of languages: 
-  - `existing_set` (from phase 1; SIGMORPHON languages + Ainu) and 
+  - `existing_set` (from phase 1; SIGMORPHON languages and Ainu) and 
   - `new_set` (from phase 2; new languages). 
 
-Participation can be in only one of the two sets, or in both. However, in any case, a submission should contain predictions for all languages of a set (5 languages for `existing_set` and 5 languages for `new_set`).  
+Participation can be in only one of the two tracks, or in both. However, in either case, a submission should contain predictions for *all languages* of a track (5 languages for `existing_set` and 5 languages for `new_set`).  
 Since the test sets of the `existing_set` are available online, we kindly ask participants **not** to use them for training.
 
 In case of doubt about a rule, please feel free to check with us.
@@ -113,7 +113,7 @@ In phase 2, we will mainly release new **test** datasets due to licensing restri
 To help calibrate the models, we provide at least **two fully segmented and glossed sentences** in the `data` folder.
 
 #### Training data restrictions
-Regarding training data for glossing, we restrict the glossing data to those released in the GitHub repository for phase 2 + the publicly accessible multilingual IGT datasets GlossLM and PolyGloss:
+Regarding training data for glossing, we restrict the glossing data to those released in the GitHub repository for phase 2 and the publicly accessible multilingual IGT datasets GlossLM and PolyGloss:
 - [GlossLM](https://huggingface.co/datasets/lecslab/glosslm-corpus)
 - [PolyGloss](https://huggingface.co/datasets/lecslab/polygloss-corpus)
 
@@ -136,28 +136,29 @@ We will use the following metrics to evaluate the predicted gloss quality: *Morp
 The main metric for the ranking is **MER**, following [Ginn et al., (2026)](https://aclanthology.org/2026.acl-long.1657/), while both accuracy scores follow the previous literature for information purposes.  
 The evaluation relies on the [`glossing` package](https://github.com/michaelpginn/glossing/tree/main) and can be run using the [`evaluation.py`](evaluation.py) file.
 
-We will average each language's evaluation metric scores per language set.
+We will average each language's evaluation metric scores per track (i.e., set of languages).
 
 ## Output submission
 Submission method details TBA very soon.
 
 ### Submission format
 The output file should be a filled version of the test CSV per track.  
-The `glosses` column should be filled with the system prediction. Additionally, the `segmentation` column can also be provided (for the complementary evaluation).
+The `glosses` column should be filled with the system prediction. Additionally, the `segmentation` column can also be provided (for the *optional* complementary evaluation).
 The structure of the file (row and column order) should be kept.
 
 
 ### Submission method
-Several submissions can be made, but only **one main submission** (to be decided by the participants before the result announcement) will be considered. The main submission is to be specified **per track**; it can be a different system *per track* (but *not inside a track*).
+Several submissions can be made, but only **one main submission** (to be decided by the participants before the result announcement) will be considered.  
+The main submission is to be specified **per track**. When participating in both tracks, the system or approach may be different across tracks but not **within** the track (i.e., the predictions for the five languages should come from one approach).
 
 The deadline for the submission is: **08/12/2026** (AoE).
 
 ## System description
-Participation in the Shared Task is valid **only** when a system description article is written about the output submission. We acknowledge that the timeline for the Shared Task is quite tight: we therefore recommend that each participant start writing it as soon as possible.  
+Participation in the Shared Task is valid **only** when a system description article is written about the output submission. Each team should write **one** system description covering all tracks in which it participated. We acknowledge that the timeline for the Shared Task is quite tight: we therefore recommend that each participating team start writing it as soon as possible.  
 Please let us know if you require any deadline extension or any support regarding the writing (e.g., mentorship).  
 
 System descriptions mostly follow the general policy as for our workshop submissions (i.e., the standard \*ACL submissions). Articles should use the same \*ACL template. However, there are two differences:
-- Page length: system description articles should have a maximum of **6 pages** (excluding Limitations, Ethical considerations, References, and Appendices) for the submission (there will be an extra page for the camera-ready version)
+- Page length: system description articles should have a maximum of **6 pages** (excluding Limitations, Ethical considerations, References, and Appendices) for the submission (there will be an extra page for the camera-ready version).
 - Anonymity: the submissions should not be anonymised. It should be clear to the reviewer which submission is described (e.g., a title with the team name).
 
 The system description should be clear about the following points:
@@ -166,9 +167,11 @@ The system description should be clear about the following points:
 - the licence of any *external* datasets
 - the model(s) which were used
 - the overall methodology of the system
-- the systems leading to the submitted outputs for the shared task, with an emphasis on **one main submission**.
+- the systems leading to the submitted outputs for the shared task, with an emphasis on the **main submission**.
 
-System descriptions for the Shared Task should also be submitted on the main OpenReview submission platform (cf. workshop guidelines). Accepted system descriptions will also be in the workshop proceedings.  
+If your system differs across tracks, please state clearly which method or data applies to each track.
+
+System descriptions for the Shared Task should be submitted on the main OpenReview submission platform (cf. workshop guidelines) by selecting the `Shared Task system description` article type. Accepted system descriptions will also be in the workshop proceedings.  
 The deadline for the system description article is: **15/12/2026** (AoE).
 
 The citation for our Findings article regarding the Shared Task will be given soon.

@@ -144,8 +144,8 @@ Submission method details TBA very soon.
 ### Submission format
 The output file should be a filled version of the test CSV per track.  
 The `glosses` column should be filled with the system prediction. Additionally, the `segmentation` column can also be provided (for the *optional* complementary evaluation).
-The structure of the file (row and column order) should be kept.
-
+The structure of the file (row and column order) should be kept.  
+The [`dummy_submission`](dummy_submission/) folder contains dummy files in the submission format.
 
 ### Submission method
 Several submissions can be made, but only **one main submission** (to be decided by the participants before the result announcement) will be considered.  

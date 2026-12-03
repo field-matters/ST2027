@@ -163,7 +163,7 @@ If there is an issue, it will display `failed`, and you can check the log to see
 4. Finally, you can choose to **publish** your submission with a green button in the `Actions` column. Once clicked, the button will become a green tick mark.
 5. You can confirm that your submission is taken into account in the `Results` tab which contains the leaderboard (and check a proxy ranking; cf. below).
 
-The leaderboard score is only here as a check; it is **not** the final shared task score, which will be cmoputed by averaging the evaluation metrics differently.  
+The leaderboard score is only here as a check; it is **not** the final shared task score, which will be computed by averaging the evaluation metrics differently.  
 If you have segmentation outputs in the dedicated column, please leave them in the CSV file; we will download all the submitted ZIP files and process them on our side.
 
 The deadline for the submission is ~~08/12/2026~~ **10/12/2026** (AoE).

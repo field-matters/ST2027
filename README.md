@@ -156,12 +156,12 @@ The leaderboard is now on Codabench!
 1. Submission for each track can be accessed in the `My submissions` tab > `Phase 3 - existing_set` or `Phase 3 - new_set`.  
 2. Two important points when submitting the predictions:
    - The CSV file has to be named `predictions.csv`.
-   - The CSV file has to be compressed into a ZIP file (on its own), as the platform only accepts ZIP files.
+   - The CSV file has to be compressed into a ZIP file (on its own), as the platform only accepts ZIP files (an example is in the `dummy_submission` folder).
 
 3. Once your prediction file is uploaded, the evaluation will run automatically. If everything is fine, it will display an *aggregated* score of MER as a check (with a `finished` status).  
 If there is an issue, it will display `failed`, and you can check the log to see the issue.
 4. Finally, you can choose to **publish** your submission with a green button in the `Actions` column. Once clicked, the button will become a green tick mark.
-5. You can confirm that your submission is taken into account in the `Results` tab which contains the leaderboard (and check a proxy ranking; cf. below).
+5. You can confirm that your submission is taken into account in the `Results` tab which contains the leaderboard (and check a proxy ranking; cf. below).  
 
 The leaderboard score is only here as a check; it is **not** the final shared task score, which will be computed by averaging the evaluation metrics differently.  
 If you have segmentation outputs in the dedicated column, please leave them in the CSV file; we will download all the submitted ZIP files and process them on our side.

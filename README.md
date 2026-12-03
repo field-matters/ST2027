@@ -3,18 +3,18 @@
 ## Important links
 - [Announcements and general contact (Google group)](https://groups.google.com/g/fm-shared-task-glossing-2027)
 - [Registration (Google form)](https://forms.gle/v8wYmSyyLHptSfov9)
-- CodaBench competition (TBA)
+- [Codabench competition](https://www.codabench.org/competitions/18724/)
 
 ## Important dates (DD/MM/YYYY)
 - Shared Task details finalised: 26/10/2026
 - Phase 1: Beginning of the development phase: 26/10/2026
 - Phase 2: Information about the new languages: 03/11/2026
 - Phase 3: Test set release (beginning of the test phase): 17/11/2026
-- Output submission deadline: 08/12/2026
+- Output submission deadline: ~~08/12/2026~~ **10/12/2026**
 - System description deadline: 15/12/2026
 - Notification of acceptance: 11/01/2027
 - Camera-ready deadline: 22/01/2027
-- Workshop dates: 09-14/03/2027
+- Workshop date: 14/03/2027
 
 **All deadlines are 23:59 UTC-12 ('Anywhere on Earth').**
 
@@ -139,7 +139,6 @@ The evaluation relies on the [`glossing` package](https://github.com/michaelpgin
 We will average each language's evaluation metric scores per track (i.e., set of languages).
 
 ## Output submission
-Submission method details TBA very soon.
 
 ### Submission format
 The output file should be a filled version of the test CSV per track.  
@@ -151,7 +150,22 @@ The [`dummy_submission`](dummy_submission/) folder contains dummy files in the s
 Several submissions can be made, but only **one main submission** (to be decided by the participants before the result announcement) will be considered.  
 The main submission is to be specified **per track**. When participating in both tracks, the system or approach may be different across tracks but not **within** the track (i.e., the predictions for the five languages should come from one approach).
 
-The deadline for the submission is: **08/12/2026** (AoE).
+#### NEW: How to submit your predictions
+The leaderboard is now on Codabench!
+1. Submission for each track can be accessed in the `My submissions` tab > `Phase 3 - existing_set` or `Phase 3 - new_set`.  
+2. Two important points when submitting the predictions:
+   - The CSV file has to be named `predictions.csv`.
+   - The CSV file has to be compressed into a ZIP file (on its own), as the platform only accepts ZIP files.
+
+3. Once your prediction file is uploaded, the evaluation will run automatically. If everything is fine, it will display an *aggregated* score of MER as a check (with a `finished` status).  
+If there is an issue, it will display `failed`, and you can check the log to see the issue.
+4. Finally, you can choose to **publish** your submission with a green button in the `Actions` column. Once clicked, the button will become a green tick mark.
+5. You can confirm that your submission is taken into account in the `Results` tab which contains the leaderboard (and check a proxy ranking; cf. below).
+
+The leaderboard score is only here as a check; it is **not** the final shared task score, which will be cmoputed by averaging the evaluation metrics differently.  
+If you have segmentation outputs in the dedicated column, please leave them in the CSV file; we will download all the submitted ZIP files and process them on our side.
+
+The deadline for the submission is ~~08/12/2026~~ **10/12/2026** (AoE).
 
 ## System description
 Participation in the Shared Task is valid **only** when a system description article is written about the output submission. Each team should write **one** system description covering all tracks in which it participated. We acknowledge that the timeline for the Shared Task is quite tight: we therefore recommend that each participating team start writing it as soon as possible.  

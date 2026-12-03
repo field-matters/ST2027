@@ -11,6 +11,7 @@
 - Phase 2: Information about the new languages: 03/11/2026
 - Phase 3: Test set release (beginning of the test phase): 17/11/2026
 - Output submission deadline: ~~08/12/2026~~ **10/12/2026**
+- Output and system description form deadline: 11/12/2026
 - System description deadline: 15/12/2026
 - Notification of acceptance: 11/01/2027
 - Camera-ready deadline: 22/01/2027
@@ -166,6 +167,8 @@ The leaderboard score is only here as a check; it is **not** the final shared ta
 If you have segmentation outputs in the dedicated column, please leave them in the CSV file; we will download all the submitted ZIP files and process them on our side.
 
 The deadline for the submission is ~~08/12/2026~~ **10/12/2026** (AoE).
+
+We will also provide a form to fill in between 07/12/2026 (release) and **11/12/2026** (AoE deadline) to collect information on your main submission (mainly its Codabench ID) and a short paragraph (5–10 sentences) summarising your system (including the data used). This text will be featured directly in the Shared Task Findings article.
 
 ## System description
 Participation in the Shared Task is valid **only** when a system description article is written about the output submission. Each team should write **one** system description covering all tracks in which it participated. We acknowledge that the timeline for the Shared Task is quite tight: we therefore recommend that each participating team start writing it as soon as possible.  

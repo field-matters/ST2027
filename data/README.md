@@ -88,5 +88,24 @@ We recall the following points:
 | Nyangbo | 248 | Tsou | 194 |
 | **Total** | **1,025** | **Total** | **781** |
 
+## Surprise languages
+The surprise set covers two languages:
+- Sakha (`sah`, `yaku1245`)
+- Shughni (`sgh`, `shug1248`)
+
+The [`surprise`](surprise/) folder contains the new dev and test sets.  
+We report the number of sentences per language in the test set.
+
+| Language  | Sentences |
+|-----------|----------:|
+| Sakha | 44 |
+| Shughni | 150 |
+| **Total** | **194** |
+
+We note that:
+- The translations are different: Sakha features English translations, while the Shughni dataset contains **Russian** translations.
+- The two sentences of the dev datasets come from the same corpus as the test set.
+
+
 ## Citations
 All dataset citations are in the main README file.

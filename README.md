@@ -68,7 +68,7 @@ The goal is to predict the **glossed sentence** (third row).
 
 The Shared Task will be in **three phases**:
 - Phase 1: The development phase starts with the 5 languages mentioned below.
-- Phase 2: The development phase continues with information about new languages ('surprise languages').
+- Phase 2: The development phase continues with information about new languages.
 - Phase 3: The test phase starts with the release of the test sets.
 
 ## Languages
@@ -82,6 +82,9 @@ The task will cover the following languages:
   - Japhug (`jya`, `japh1234`): Sino-Tibetan (Gyalrong) language spoken in Southwestern China
   - Mukri Kurdish (`ckb`, `mukr1239`): Indo-European (Indo-Iranian) language spoken in the northwestern part of Iran; it belongs to the dialect group of Central Kurdish (`ckb`).
   - Tsou (`tsu`, `tsou1248`): Austronesian language spoken in Taiwan.
+- [NEW] **2 surprise languages** with test datasets (and small dev sets):
+  - Sakha (`sah`, `yaku1245`): Turkic language spoken in the eastern part of Russia.
+  - Shughni (`sgh`, `shug1248`): Indo-European (Indo-Iranian) language spoken in Tajikistan and Afghanistan.
 
 The corresponding citations for the languages are detailed in a section below.
 
@@ -128,6 +131,12 @@ We release the test datasets for both tracks: `existing_set` (phase 1) and `new_
 The CSV structure is the same as in the development phase, but the `segmentation` and the `glosses` columns are empty.
 
 We provide dataset statistics in the `data` folder.
+
+## \[NEW2\] Two surprise languages (optional)
+
+We release a small dev set (2 instances) and a test set for the two languages in the [`data/surprise`](data/surprise/) folder.  
+The translation language for Shughni is Russian and not English.  
+Participation in this track is purely optional.
 
 ## Evaluation
 
@@ -216,6 +225,8 @@ Hiroshi Nakagawa; Anna Bugaeva; Miki Kobayashi and Yoshimi Yoshikawa (2016-2024)
 #### New datasets: Mukri Kurdish (phase 2)
 - TBA to avoid any overlap during the test phase
 
+#### Surprise datasets
+- TBA to avoid any overlap during the test phase
 
 ### Potential training corpora
 Here are the two versions of the multilingual glossed corpora, which can be used for training and which also contain some evaluation languages.

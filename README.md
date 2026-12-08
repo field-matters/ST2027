@@ -3,7 +3,8 @@
 ## Important links
 - [Announcements and general contact (Google group)](https://groups.google.com/g/fm-shared-task-glossing-2027)
 - [Registration (Google form)](https://forms.gle/v8wYmSyyLHptSfov9)
-- [Codabench competition](https://www.codabench.org/competitions/18724/)
+- [Codabench competition](https://www.codabench.org/competitions/18724/) (deadline: 10/12/2026)
+- [System description form](https://forms.gle/FYBStQ4k4NuG7Ecd6) (deadline: 11/12/2026)
 
 ## Important dates (DD/MM/YYYY)
 - Shared Task details finalised: 26/10/2026
@@ -83,7 +84,7 @@ The task will cover the following languages:
   - Mukri Kurdish (`ckb`, `mukr1239`): Indo-European (Indo-Iranian) language spoken in the northwestern part of Iran; it belongs to the dialect group of Central Kurdish (`ckb`).
   - Tsou (`tsu`, `tsou1248`): Austronesian language spoken in Taiwan.
 - [NEW] **2 surprise languages** with test datasets (and small dev sets):
-  - Sakha (`sah`, `yaku1245`): Turkic language spoken in the eastern part of Russia.
+  - Sakha (`sah`, `yaku1245`): Turkic language spoken in Siberia.
   - Shughni (`sgh`, `shug1248`): Indo-European (Indo-Iranian) language spoken in Tajikistan and Afghanistan.
 
 The corresponding citations for the languages are detailed in a section below.

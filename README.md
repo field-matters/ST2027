@@ -136,7 +136,7 @@ We provide dataset statistics in the `data` folder.
 ## \[NEW2\] Two surprise languages (optional)
 
 We release a small dev set (2 instances) and a test set for the two languages in the [`data/surprise`](data/surprise/) folder.  
-The translation language for Shughni is Russian and not English.  
+The translation language for Shughni is Russian and not English (but the glosses are in English).  
 Participation in this track is purely optional.
 
 ## Evaluation

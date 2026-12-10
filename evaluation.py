@@ -22,4 +22,8 @@ def evaluate_gloss_df(pred_df, gold_df):
     pred_gloss_list = pred_df['glosses'].tolist()
     gold_gloss_list = gold_df['glosses'].tolist()
 
+    pred_gloss_list = [str(gloss_sent) for gloss_sent in pred_gloss_list]
+
     return evaluate_gloss_list(pred_gloss_list, gold_gloss_list)
+
+

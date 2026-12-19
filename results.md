@@ -2,7 +2,10 @@
 
 Below are the main results from the Shared Task.  
 We report the glossing performance with three metrics (**MER**, morpheme accuracy, and word accuracy).  
-The scores are displayed per track, with an averaged MER (main metric for the ranking) per language. 
+The scores are displayed per track, with an averaged MER (main metric for the ranking) across all languages of a track. 
+
+We report detailed *glossing* results with more metrics and all submissions in the [`results`](results/) folder (CSV files).  
+We also evaluated *segmentation* results using morpheme-level F1-score for participants who opted in. Results with further metrics are also reported in the CSV files.
 
 ## `existing_set`
 
@@ -51,6 +54,7 @@ The scores are displayed per track, with an averaged MER (main metric for the ra
 | hsiaosuan | 1093830 | 0.421 | 0.466 | **0.376** |
 | lingdoc | 1097479 | 0.425 | **0.287** | 0.562 |
 | sztaki-hlt | 1094650 | 0.481 | 0.463 | 0.499 |
+| glosofidi | 1101312 | 0.578 | 0.441 | 0.714 |
 | malper | 1096084 | 0.578 | 0.693 | 0.464 |
 | jeetu_sk | 1099779 | 0.734 | 0.725 | 0.742 |
 | interlinea | 1099697 | 0.771 | 0.772 | 0.770 |

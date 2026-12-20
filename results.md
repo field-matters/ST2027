@@ -2,10 +2,10 @@
 
 Below are the main results from the Shared Task.  
 We report the glossing performance with three metrics (**MER**, morpheme accuracy, and word accuracy).  
-The scores are displayed per track, with an averaged MER (main metric for the ranking) across all languages of a track. 
+The scores are displayed per track, with an averaged MER (the main metric for the ranking) across all languages in that track. 
 
 We report detailed *glossing* results with more metrics and all submissions in the [`results`](results/) folder (CSV files).  
-We also evaluated *segmentation* results using morpheme-level F1-score for participants who opted in. Results with further metrics are also reported in the CSV files.
+We also evaluated [*segmentation* results](results/segmentation_results.md) using morpheme-level F1-score for participants who opted in. Results with further metrics are also reported in the CSV files.
 
 ## `existing_set`
 

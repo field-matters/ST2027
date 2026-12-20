@@ -144,7 +144,7 @@ Participation in this track is purely optional.
 We will mainly evaluate the quality of the predicted gloss. However, we encourage submissions to be able to handle *morphological segmentation* (second tier of Figure 1), since field linguists usually analyse sentences into morphemes before producing glosses.
 
 We will use the following metrics to evaluate the predicted gloss quality: *Morpheme Error Rate* (MER), *Word-level Accuracy*, and *Morpheme-level Accuracy*.  
-The main metric for the ranking is **MER**, following [Ginn et al., (2026)](https://aclanthology.org/2026.acl-long.1657/), while both accuracy scores follow the previous literature for information purposes.  
+The main metric for ranking is **MER**, following [Ginn et al. (2026)](https://aclanthology.org/2026.acl-long.1657/), while both accuracy scores follow the previous literature for information purposes.  
 The evaluation relies on the [`glossing` package](https://github.com/michaelpginn/glossing/tree/main) and can be run using the [`evaluation.py`](evaluation.py) file.
 
 We will average each language's evaluation metric scores per track (i.e., set of languages).
@@ -203,6 +203,12 @@ The deadline for the system description article is: **15/12/2026** (AoE).
 
 The citation for our Findings article regarding the Shared Task will be given soon.
 
+## Results
+
+We release the main shared task results in [`results.md`](results.md), which only reports the MER per track (with per-language details). 
+Additionally, we publish more metrics per language in the [`results` folder](results/).
+
+For teams who agreed, we also computed the segmentation scores (cf. the [`results` folder](results/)). The ranking for the segmentation task is computed using the morpheme-level F1-score.
 
 ## Citations
 ### Evaluation datasets
@@ -247,4 +253,4 @@ We warmly thank the organisers of the SIGMORPHON 2023 Shared Task, especially Mi
 
 ## Contact
 We suggest using the [Google group](https://groups.google.com/g/fm-shared-task-glossing-2027) for general questions that may interest all participants.  
-For private questions, please write to Shu Okabe (shu dot okabe at tum dot de).
+For private questions, please write to Shu Okabe (shu dot okabe at centralesupelec dot fr).

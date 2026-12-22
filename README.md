@@ -13,7 +13,7 @@
 - Phase 3: Test set release (beginning of the test phase): 17/11/2026
 - Output submission deadline: ~~08/12/2026~~ **10/12/2026**
 - Output and system description form deadline: 11/12/2026
-- System description deadline: 15/12/2026
+- System description deadline: ~~15/12/2026~~ ~~22/12/2026~~ **27/12/2026** (extended)
 - Notification of acceptance: 11/01/2027
 - Camera-ready deadline: 22/01/2027
 - Workshop date: 14/03/2027
